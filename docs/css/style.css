@@ -816,9 +816,20 @@ table.gs td { width: 40%; }
 
 /* UMass Amherst logo next to the affiliation (figures/umass-logo.svg or .png) */
 .affil { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
-.affil-logo { display: inline-flex; }
-.affil-logo img { height: 40px; width: auto; display: block; }
+.affil-logo { display: inline-flex; margin-top: 12px; }
+.affil-logo img { height: 56px; width: auto; display: block; }
+@media (max-width: 600px) { .affil-logo img { height: 46px; } }
 
 /* author names link to their homepages */
 .authors a { white-space: nowrap; color: var(--accent); text-decoration: underline; text-decoration-color: rgba(46, 74, 158, .35); text-decoration-thickness: 1.5px; text-underline-offset: 4px; transition: text-decoration-color .15s; }
 .authors a:hover { text-decoration-color: currentColor; }
+
+/* UMass Amherst logo in the nav bar */
+.affil { display: block; }
+.nav-umass { display: inline-flex; align-items: center; }
+.nav-umass img { height: 34px; width: auto; display: block; }
+.nav-sep { width: 1px; height: 26px; background: var(--line-2); }
+@media (max-width: 600px) { .nav-umass img { height: 28px; } }
+.nav-inner { gap: 18px; }
+.nav-links a { white-space: nowrap; }
+@media (max-width: 480px) { .nav-links .hide-xs { display: none; } .nav-inner { gap: 12px; } }
