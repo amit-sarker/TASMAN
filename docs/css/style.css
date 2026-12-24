@@ -833,3 +833,9 @@ table.gs td { width: 40%; }
 .nav-inner { gap: 18px; }
 .nav-links a { white-space: nowrap; }
 @media (max-width: 480px) { .nav-links .hide-xs { display: none; } .nav-inner { gap: 12px; } }
+
+/* venue badge above the title */
+.venue { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px; padding: 6px 14px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); font-size: 14px; font-weight: 500; border: 1px solid rgba(46, 74, 158, .18); }
+.venue b { font-weight: 700; }
+.venue-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(46, 74, 158, .18); }
